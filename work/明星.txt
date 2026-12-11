@@ -24,9 +24,9 @@
 许冠英,http://tv.zimtv.cn/tv/player/api/huya.php?id=11601972
 刘德华,https://vd2.bdstatic.com/mda-pjkfx92jybywmm4j/720p/h264/1697888378863819752/mda-pjkfx92jybywmm4j.mp4
 刘德华,http://live.nctv.top/huya.php?id=11342424
+刘德华,http://74.91.26.218:82/live/vlldh.m3u8
 刘德华,http://173.208.234.146/live/vlldh.m3u8
 刘德华,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342424
-刘德华,http://74.91.26.218:82/live/vlldh.m3u8
 刘德华,https://live.iill.top/huya/11342424
 刘德华,http://124.248.69.76:26781/huya/11342424
 刘德华,https://stream1.freetv.fun/liu-de-hua-2.ctv
